@@ -1,6 +1,6 @@
 # Templates
 
-Add your own templates files inside a folder named ``templates/openid_provider/``.
+Add your own templates files inside a folder named ``templates/oidc_provider/``.
 You can copy the sample html here and edit them with your own styles.
 
 **authorize.html**
