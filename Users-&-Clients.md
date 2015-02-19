@@ -2,6 +2,7 @@
 
 User and client creation it's up to you. This is because is out of the scope in the core implementation of OIDC.
 So, there are different ways to create your Clients. By displaying a HTML form or maybe if you have internal thrusted Clients you can create them programatically.
+
 For your users, the tipical situation is that you provide them a login and a registration page.
 
 [Read more about client creation](http://tools.ietf.org/html/rfc6749#section-2).
