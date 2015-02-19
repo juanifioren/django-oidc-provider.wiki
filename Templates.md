@@ -10,7 +10,7 @@ You can copy the sample html here and edit them with your own styles.
 
 <p>Client <strong>{{ client.name }}</strong> would like to access this information of you ...</p>
 
-<form method="post" action="{% url 'openid_provider:authorize' %}">
+<form method="post" action="{% url 'oidc_provider:authorize' %}">
     
     {% csrf_token %}
 
