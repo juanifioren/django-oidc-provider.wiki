@@ -39,7 +39,8 @@ class MyAppScopeClaims(AbstractScopeClaims):
         return dic
 ```
 
-See how we create our own scopes using the convention
+See how we create our own scopes using the convention:
+
 ``def scope_<SCOPE_NAME>(self, user):``.
 
 If a field is empty or ``None`` will be cleaned from the response.
