@@ -3,6 +3,7 @@
 Install the package using pip.
 
 ```bash
+pip install django-oidc-provider
 pip install git+https://github.com/juanifioren/django-oidc-provider.git#egg=openid_provider
 ```
 
